@@ -1,0 +1,11 @@
+# Raw images, extracted embeddings and model weights are not tracked here:
+# they are large (several GB) and fully regenerable from the public sources
+# listed in the README via the numbered pipeline scripts.
+*.npy
+*.npz
+*.pth
+*.pt
+*.ckpt
+__pycache__/
+*.pyc
+.DS_Store

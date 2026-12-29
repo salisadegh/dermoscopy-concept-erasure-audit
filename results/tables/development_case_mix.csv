@@ -1,0 +1,36 @@
+item,diagnosis,level,n,pct
+diagnosis,melanoma,"Melanoma, NOS",2473,86.8023868023868
+diagnosis,melanoma,Melanoma in situ,207,7.265707265707266
+diagnosis,melanoma,Melanoma Invasive,169,5.9319059319059315
+atypical naevus (diagnosis level 4),melanoma,yes,0,0.0
+age,melanoma,15 or under,6,0.2106002106002106
+age,melanoma,not recorded,84,2.9484029484029484
+dermoscopy type,melanoma,not recorded,2593,91.01439101439101
+dermoscopy type,melanoma,contact non-polarized,256,8.985608985608986
+anatomical site,melanoma,Trunk,1091,38.29413829413829
+anatomical site,melanoma,Head and neck,582,20.428220428220428
+anatomical site,melanoma,Lower extremity,493,17.304317304317305
+anatomical site,melanoma,Upper extremity,441,15.47911547911548
+anatomical site,melanoma,not recorded,241,8.459108459108458
+anatomical site,melanoma,Anogenital region,1,0.0351000351000351
+patient identifier recorded,melanoma,yes,76,2.6676026676026674
+diagnosis,benign,Nevus,6166,77.76516584689116
+diagnosis,benign,Seborrheic keratosis,1316,16.597301046790264
+diagnosis,benign,Solar lentigo,209,2.635893555303317
+diagnosis,benign,Dermatofibroma,124,1.563879429940724
+diagnosis,benign,not recorded,113,1.4251481901879177
+diagnosis,benign,Epidermal nevus,1,0.01261193088661874
+atypical naevus (diagnosis level 4),benign,yes,455,5.738428553411527
+age,benign,15 or under,425,5.360070626812965
+age,benign,not recorded,294,3.70790768066591
+dermoscopy type,benign,not recorded,6758,85.23142893176946
+dermoscopy type,benign,contact non-polarized,1171,14.768571068230546
+anatomical site,benign,Trunk,3597,45.365115399167614
+anatomical site,benign,Lower extremity,1436,18.11073275318451
+anatomical site,benign,Head and neck,1148,14.478496657838315
+anatomical site,benign,not recorded,991,12.498423508639172
+anatomical site,benign,Upper extremity,754,9.50939588851053
+anatomical site,benign,Anogenital region,3,0.037835792659856225
+patient identifier recorded,benign,yes,340,4.288056501450372
+original image formats,earlier challenges,distinct formats,214,
+patients,all,distinct patient identifiers,368,

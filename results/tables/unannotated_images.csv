@@ -1,0 +1,10 @@
+diagnosis_3,source,n
+Basal cell carcinoma,Barcelona,2809
+Basal cell carcinoma,HAM10000,514
+Melanoma Invasive,earlier challenges,2
+Melanoma in situ,earlier challenges,4
+"Melanoma, NOS",Barcelona,553
+"Melanoma, NOS",HAM10000,221
+"Melanoma, NOS",earlier challenges,1
+"Squamous cell carcinoma, NOS",Barcelona,431
+"Squamous cell carcinoma, NOS",HAM10000,197

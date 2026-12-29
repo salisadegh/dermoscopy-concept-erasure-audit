@@ -1,0 +1,201 @@
+code,image,melanoma,hair,source,cluster,reader_hair,reader_over
+C001,ISIC_0014291,1,1,earlier challenges,2150,yes,yes
+C002,ISIC_0013072,1,0,earlier challenges,1642,yes,unsure
+C003,ISIC_0014327,1,0,earlier challenges,2161,no,
+C004,ISIC_0055388,0,1,Barcelona,3496,yes,yes
+C005,ISIC_0000163,1,1,earlier challenges,153,yes,yes
+C006,ISIC_0011149,0,1,earlier challenges,1116,yes,yes
+C007,ISIC_0013636,1,1,earlier challenges,1892,yes,yes
+C008,ISIC_0068798,1,0,Barcelona,4969,no,
+C009,ISIC_0014386,0,1,earlier challenges,2180,yes,yes
+C010,ISIC_0001960,0,1,earlier challenges,531,yes,yes
+C011,ISIC_0012970,0,1,earlier challenges,1595,yes,unsure
+C012,ISIC_0013600,0,0,earlier challenges,1877,no,
+C013,ISIC_0071285,0,0,Barcelona,3750,yes,yes
+C014,ISIC_0011161,1,1,earlier challenges,1124,yes,yes
+C015,ISIC_0014814,0,0,earlier challenges,2429,no,
+C016,ISIC_0014164,0,1,earlier challenges,2108,yes,yes
+C017,ISIC_0065175,0,0,Barcelona,4214,yes,yes
+C018,ISIC_0066439,0,1,Barcelona,3828,yes,yes
+C019,ISIC_0015156,1,0,earlier challenges,2609,yes,no
+C020,ISIC_0057973,1,1,Barcelona,3310,yes,yes
+C021,ISIC_0012151,1,1,earlier challenges,1254,yes,yes
+C022,ISIC_0056655,1,0,Barcelona,3154,unsure,unsure
+C023,ISIC_0000504,0,0,earlier challenges,427,yes,yes
+C024,ISIC_0011099,1,1,earlier challenges,1081,yes,yes
+C025,ISIC_0009897,1,0,earlier challenges,694,yes,yes
+C026,ISIC_0064417,0,1,Barcelona,3802,yes,yes
+C027,ISIC_0013581,1,0,earlier challenges,1867,unsure,unsure
+C028,ISIC_0009928,0,0,earlier challenges,716,no,
+C029,ISIC_0011367,0,0,earlier challenges,1210,yes,no
+C030,ISIC_0015627,0,0,earlier challenges,2739,yes,no
+C031,ISIC_0072745,0,1,Barcelona,4510,yes,yes
+C032,ISIC_0067048,0,0,Barcelona,4629,yes,yes
+C033,ISIC_0010231,1,0,earlier challenges,891,unsure,unsure
+C034,ISIC_0012356,1,1,earlier challenges,1355,yes,yes
+C035,ISIC_0013997,1,0,earlier challenges,2046,unsure,no
+C036,ISIC_0062137,0,1,Barcelona,2895,yes,yes
+C037,ISIC_0056960,0,1,Barcelona,3863,yes,yes
+C038,ISIC_0015021,0,1,earlier challenges,2554,yes,yes
+C039,ISIC_0056921,1,1,Barcelona,3852,yes,yes
+C040,ISIC_0072418,1,0,Barcelona,3982,yes,yes
+C041,ISIC_0063992,1,0,Barcelona,4730,yes,yes
+C042,ISIC_0013772,0,0,earlier challenges,1949,no,
+C043,ISIC_0014440,0,1,earlier challenges,2197,yes,yes
+C044,ISIC_0013634,1,0,earlier challenges,1890,no,
+C045,ISIC_0014233,1,0,earlier challenges,2133,no,
+C046,ISIC_0005620,0,1,earlier challenges,589,yes,yes
+C047,ISIC_0014985,1,0,earlier challenges,2534,yes,yes
+C048,ISIC_0000351,0,1,earlier challenges,311,yes,no
+C049,ISIC_0071069,1,0,Barcelona,3178,yes,yes
+C050,ISIC_0002251,0,1,earlier challenges,536,yes,yes
+C051,ISIC_0060033,1,1,Barcelona,4355,yes,yes
+C052,ISIC_0010229,0,0,earlier challenges,890,yes,no
+C053,ISIC_0013643,0,0,earlier challenges,1895,yes,unsure
+C054,ISIC_0013908,1,1,earlier challenges,2008,yes,no
+C055,ISIC_0072030,1,0,Barcelona,3078,unsure,unsure
+C056,ISIC_0066251,0,0,Barcelona,4167,yes,yes
+C057,ISIC_0053791,1,0,Barcelona,2994,yes,unsure
+C058,ISIC_0066626,1,1,Barcelona,4766,yes,yes
+C059,ISIC_0054528,1,1,Barcelona,3239,yes,yes
+C060,ISIC_0010857,0,1,earlier challenges,1061,yes,yes
+C061,ISIC_0000501,0,0,earlier challenges,425,yes,no
+C062,ISIC_0010864,0,1,earlier challenges,1067,yes,yes
+C063,ISIC_0000205,0,0,earlier challenges,188,yes,yes
+C064,ISIC_0010496,0,0,earlier challenges,1007,yes,yes
+C065,ISIC_0068504,0,0,Barcelona,4457,yes,unsure
+C066,ISIC_0010382,0,0,earlier challenges,963,no,
+C067,ISIC_0000297,1,1,earlier challenges,266,yes,yes
+C068,ISIC_0053555,1,1,Barcelona,2906,yes,yes
+C069,ISIC_0015251,1,1,earlier challenges,2661,yes,yes
+C070,ISIC_0001134,1,0,earlier challenges,491,no,
+C071,ISIC_0070766,0,0,Barcelona,4701,yes,yes
+C072,ISIC_0062721,1,1,Barcelona,4011,yes,unsure
+C073,ISIC_0013577,1,0,earlier challenges,1863,no,
+C074,ISIC_0000120,0,0,earlier challenges,112,yes,yes
+C075,ISIC_0062364,1,1,Barcelona,4597,yes,yes
+C076,ISIC_0010856,0,0,earlier challenges,1060,no,
+C077,ISIC_0056178,0,0,Barcelona,3166,no,
+C078,ISIC_0012898,0,1,earlier challenges,1565,yes,yes
+C079,ISIC_0062335,0,1,Barcelona,4042,yes,yes
+C080,ISIC_0014969,0,1,earlier challenges,2526,yes,yes
+C081,ISIC_0015417,0,1,earlier challenges,2706,yes,yes
+C082,ISIC_0056659,1,0,Barcelona,3520,yes,yes
+C083,ISIC_0000552,1,1,earlier challenges,473,yes,yes
+C084,ISIC_0000300,1,1,earlier challenges,269,yes,yes
+C085,ISIC_0063136,0,0,Barcelona,4658,no,
+C086,ISIC_0000298,1,0,earlier challenges,267,yes,yes
+C087,ISIC_0000549,1,1,earlier challenges,470,yes,yes
+C088,ISIC_0055741,1,0,Barcelona,3591,yes,yes
+C089,ISIC_0000517,1,0,earlier challenges,439,unsure,no
+C090,ISIC_0000379,0,0,earlier challenges,335,yes,yes
+C091,ISIC_0012699,0,1,earlier challenges,1482,yes,yes
+C092,ISIC_0058857,0,1,Barcelona,4196,yes,yes
+C093,ISIC_0000140,1,1,earlier challenges,132,yes,yes
+C094,ISIC_0054982,1,0,Barcelona,3385,no,
+C095,ISIC_0011329,1,0,earlier challenges,1185,yes,no
+C096,ISIC_0012209,0,1,earlier challenges,1280,yes,no
+C097,ISIC_0054176,0,0,Barcelona,3122,yes,unsure
+C098,ISIC_0057094,0,0,Barcelona,3821,yes,yes
+C099,ISIC_0013998,0,1,earlier challenges,2047,yes,yes
+C100,ISIC_0000434,1,0,earlier challenges,371,yes,no
+C101,ISIC_0007038,0,0,earlier challenges,609,yes,no
+C102,ISIC_0000148,1,1,earlier challenges,139,yes,yes
+C103,ISIC_0014049,1,0,earlier challenges,2063,yes,no
+C104,ISIC_0001142,1,0,earlier challenges,493,yes,yes
+C105,ISIC_0014361,1,1,earlier challenges,2173,yes,yes
+C106,ISIC_0010320,0,0,earlier challenges,922,yes,yes
+C107,ISIC_0010468,1,0,earlier challenges,988,no,
+C108,ISIC_0058211,0,1,Barcelona,4099,yes,yes
+C109,ISIC_0069487,0,0,Barcelona,4873,yes,yes
+C110,ISIC_0014183,1,1,earlier challenges,2116,yes,yes
+C111,ISIC_0054677,1,1,Barcelona,3277,yes,yes
+C112,ISIC_0070629,1,0,Barcelona,3592,unsure,unsure
+C113,ISIC_0012359,0,0,earlier challenges,1358,yes,no
+C114,ISIC_0070170,1,0,Barcelona,4399,yes,yes
+C115,ISIC_0055679,0,0,Barcelona,3573,unsure,no
+C116,ISIC_0000092,0,1,earlier challenges,85,yes,yes
+C117,ISIC_0014108,1,1,earlier challenges,2085,yes,yes
+C118,ISIC_0015118,0,1,earlier challenges,2589,yes,yes
+C119,ISIC_0069481,1,1,Barcelona,3679,yes,yes
+C120,ISIC_0014635,0,1,earlier challenges,2309,yes,yes
+C121,ISIC_0071868,0,0,Barcelona,5061,yes,no
+C122,ISIC_0012988,1,1,earlier challenges,1602,yes,yes
+C123,ISIC_0058935,1,1,Barcelona,2990,yes,yes
+C124,ISIC_0004715,0,1,earlier challenges,581,yes,yes
+C125,ISIC_0053609,0,1,Barcelona,2923,yes,no
+C126,ISIC_0014489,1,0,earlier challenges,2212,yes,yes
+C127,ISIC_0071788,1,0,Barcelona,4978,yes,yes
+C128,ISIC_0055435,0,1,Barcelona,3207,yes,yes
+C129,ISIC_0012512,1,1,earlier challenges,1425,yes,yes
+C130,ISIC_0014526,0,0,earlier challenges,2228,yes,no
+C131,ISIC_0059049,0,0,Barcelona,4226,yes,unsure
+C132,ISIC_0014703,1,0,earlier challenges,2355,yes,no
+C133,ISIC_0067240,1,1,Barcelona,3599,yes,yes
+C134,ISIC_0000169,1,1,earlier challenges,157,yes,yes
+C135,ISIC_0013644,1,1,earlier challenges,1896,yes,yes
+C136,ISIC_0014419,0,0,earlier challenges,2188,yes,no
+C137,ISIC_0058633,0,1,Barcelona,3553,yes,yes
+C138,ISIC_0071746,1,1,Barcelona,3190,yes,unsure
+C139,ISIC_0055405,1,0,Barcelona,3212,no,
+C140,ISIC_0066492,1,1,Barcelona,2975,yes,yes
+C141,ISIC_0071996,1,1,Barcelona,3436,yes,yes
+C142,ISIC_0065554,0,0,Barcelona,3927,no,
+C143,ISIC_0010350,1,0,earlier challenges,945,yes,yes
+C144,ISIC_0015219,1,1,earlier challenges,2647,yes,yes
+C145,ISIC_0060794,0,1,Barcelona,4438,yes,yes
+C146,ISIC_0014525,1,1,earlier challenges,2227,yes,yes
+C147,ISIC_0065153,0,0,Barcelona,4111,unsure,unsure
+C148,ISIC_0013953,1,1,earlier challenges,2024,yes,yes
+C149,ISIC_0069889,1,0,Barcelona,4729,yes,yes
+C150,ISIC_0058530,0,0,Barcelona,3285,yes,yes
+C151,ISIC_0010067,1,1,earlier challenges,826,yes,unsure
+C152,ISIC_0011296,0,0,earlier challenges,1166,yes,no
+C153,ISIC_0063190,1,1,Barcelona,4664,yes,no
+C154,ISIC_0013403,0,1,earlier challenges,1793,yes,no
+C155,ISIC_0065393,0,1,Barcelona,4823,yes,yes
+C156,ISIC_0072855,0,1,Barcelona,5073,yes,yes
+C157,ISIC_0014582,0,1,earlier challenges,2259,yes,yes
+C158,ISIC_0063244,0,0,Barcelona,2978,unsure,unsure
+C159,ISIC_0014835,0,1,earlier challenges,2445,yes,yes
+C160,ISIC_0009078,0,1,earlier challenges,654,yes,yes
+C161,ISIC_0069624,1,0,Barcelona,4990,no,
+C162,ISIC_0014857,1,0,earlier challenges,2460,unsure,unsure
+C163,ISIC_0011393,0,0,earlier challenges,1222,no,
+C164,ISIC_0000150,1,0,earlier challenges,141,yes,yes
+C165,ISIC_0072299,1,0,Barcelona,3097,yes,yes
+C166,ISIC_0067366,0,1,Barcelona,3820,yes,yes
+C167,ISIC_0000166,1,0,earlier challenges,155,yes,yes
+C168,ISIC_0068084,0,0,Barcelona,3733,yes,yes
+C169,ISIC_0013516,0,0,earlier challenges,1841,unsure,unsure
+C170,ISIC_0000278,1,0,earlier challenges,252,yes,unsure
+C171,ISIC_0009910,1,1,earlier challenges,703,yes,yes
+C172,ISIC_0010055,0,1,earlier challenges,815,yes,no
+C173,ISIC_0009956,0,1,earlier challenges,743,yes,yes
+C174,ISIC_0014772,1,1,earlier challenges,2396,yes,yes
+C175,ISIC_0058927,0,0,Barcelona,4206,yes,yes
+C176,ISIC_0063311,0,0,Barcelona,4672,no,
+C177,ISIC_0010029,1,0,earlier challenges,799,no,
+C178,ISIC_0012143,0,1,earlier challenges,1249,yes,yes
+C179,ISIC_0012527,0,1,earlier challenges,1435,yes,no
+C180,ISIC_0059486,1,0,Barcelona,4228,yes,yes
+C181,ISIC_0000100,0,1,earlier challenges,93,yes,yes
+C182,ISIC_0000170,1,1,earlier challenges,158,yes,yes
+C183,ISIC_0000036,1,1,earlier challenges,34,yes,yes
+C184,ISIC_0012094,0,0,earlier challenges,1230,yes,no
+C185,ISIC_0069414,0,1,Barcelona,3580,yes,yes
+C186,ISIC_0061454,1,0,Barcelona,3056,yes,yes
+C187,ISIC_0061685,1,1,Barcelona,4081,yes,yes
+C188,ISIC_0053530,0,0,Barcelona,2893,yes,no
+C189,ISIC_0056271,1,1,Barcelona,3707,yes,yes
+C190,ISIC_0071208,1,0,Barcelona,4833,yes,unsure
+C191,ISIC_0000416,0,0,earlier challenges,360,yes,yes
+C192,ISIC_0065545,0,0,Barcelona,4737,yes,yes
+C193,ISIC_0067845,1,0,Barcelona,4938,unsure,unsure
+C194,ISIC_0000516,1,0,earlier challenges,438,no,
+C195,ISIC_0060431,1,1,Barcelona,3659,yes,yes
+C196,ISIC_0059968,0,1,Barcelona,4080,yes,yes
+C197,ISIC_0000289,1,1,earlier challenges,260,yes,yes
+C198,ISIC_0060215,1,0,Barcelona,3208,no,
+C199,ISIC_0012473,0,0,earlier challenges,1407,unsure,no
+C200,ISIC_0064930,0,1,Barcelona,4759,yes,yes

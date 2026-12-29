@@ -1,0 +1,4 @@
+encoder,threshold,n_external,n_images_at_threshold,max_similarity,p99_similarity
+dinov2,0.92,7470,0,0.9049890019450046,0.8607071923348916
+panderm,0.84,7470,298,0.917786004914451,0.8660813573648473
+both (criterion),,7470,0,,

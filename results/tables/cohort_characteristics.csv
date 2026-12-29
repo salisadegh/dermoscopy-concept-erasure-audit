@@ -1,0 +1,7 @@
+cohort,group,n,age_median,age_q1,age_q3,age_missing,female,male,sex_missing,site::trunk,site::lower extremity,site::head and neck,site::not recorded,site::upper extremity,site::anogenital region,site::back,site::abdomen,site::face,site::foot,site::unknown,site::chest,site::neck,site::scalp,site::hand,site::genital,site::ear,site::acral
+Development (ISIC 2019 subset),All,10778,50.0,40.0,65.0,378,5191,5260,327,4688,1929,1730.0,1232.0,1195,4.0,,,,,,,,,,,,
+Development (ISIC 2019 subset),Melanoma,2849,60.0,50.0,75.0,84,1270,1499,80,1091,493,582.0,241.0,441,1.0,,,,,,,,,,,,
+Development (ISIC 2019 subset),Benign,7929,45.0,35.0,60.0,294,3921,3761,247,3597,1436,1148.0,991.0,754,3.0,,,,,,,,,,,,
+External (HAM10000),All,6915,50.0,40.0,60.0,52,3217,3648,50,1262,1507,,,702,,1389.0,810.0,325.0,226.0,200.0,199.0,100.0,59.0,55.0,45.0,33.0,3.0
+External (HAM10000),Melanoma,614,65.0,50.0,70.0,1,243,371,0,25,104,,,111,,185.0,31.0,65.0,15.0,6.0,34.0,18.0,9.0,1.0,,10.0,
+External (HAM10000),Benign,6301,50.0,40.0,60.0,51,2974,3277,50,1237,1403,,,591,,1204.0,779.0,260.0,211.0,194.0,165.0,82.0,50.0,54.0,45.0,23.0,3.0

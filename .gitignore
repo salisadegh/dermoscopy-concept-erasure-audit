@@ -1,11 +1,11 @@
-# Raw images, extracted embeddings and model weights are not tracked here:
-# they are large (several GB) and fully regenerable from the public sources
-# listed in the README via the numbered pipeline scripts.
-*.npy
-*.npz
-*.pth
-*.pt
-*.ckpt
+# Data are not redistributed: only the data README and the reader data are tracked
+data/*
+!data/README.md
+!data/reader_review/
+results/scores/
+results/tables/_parts/
+embeddings/
+.cache/
 __pycache__/
 *.pyc
 .DS_Store

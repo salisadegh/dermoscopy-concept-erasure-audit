@@ -1,0 +1,114 @@
+{
+ "isic2019_training_images": 25331,
+ "dermartifactdb_isic2019_images": 20599,
+ "removed_ham10000_origin": 9083,
+ "development_annotated": 11516,
+ "development_indeterminate": 738,
+ "development_diagnosis": 10778,
+ "development_melanoma": 2849,
+ "development_benign": 7929,
+ "development_lesion_clusters_all": 5315,
+ "development_lesion_clusters_identifier_only": 5105,
+ "near_duplicate_links": 37,
+ "development_lesion_clusters": 5082,
+ "development_lesion_id_known": 9116,
+ "development_images_in_multi_image_lesions": 7636,
+ "development_multi_image_lesions": 1940,
+ "development_max_images_per_lesion": 25,
+ "development_artefact_free": 498,
+ "development_artefact_free_melanoma": 127,
+ "development_distinct_artefact_profiles": 69,
+ "development_source_bcn": 7883,
+ "development_source_other": 2895,
+ "ham10000_images": 10015,
+ "ham10000_lesions": 7470,
+ "ham10000_one_per_lesion": 7470,
+ "ham10000_excluded_bcc": 327,
+ "ham10000_excluded_akiec": 228,
+ "ham10000_evaluated": 6915,
+ "ham10000_melanoma": 614,
+ "ham10000_benign": 6301,
+ "ph2_images": 200,
+ "development_diagnosis_3": {
+  "Nevus": 6166,
+  "Melanoma, NOS": 2473,
+  "Seborrheic keratosis": 1316,
+  "Solar lentigo": 209,
+  "Melanoma in situ": 207,
+  "Melanoma Invasive": 169,
+  "Dermatofibroma": 124,
+  "Not specified": 113,
+  "Epidermal nevus": 1
+ },
+ "development_benign_subtypes": {
+  "Nevus": 6166,
+  "Seborrheic keratosis": 1316,
+  "Solar lentigo": 209,
+  "Dermatofibroma": 124,
+  "Not specified": 113,
+  "Epidermal nevus": 1
+ },
+ "development_melanoma_subtypes": {
+  "Melanoma, NOS": 2473,
+  "Melanoma in situ": 207,
+  "Melanoma Invasive": 169
+ },
+ "development_diagnosis_confirmation": {
+  "histopathology": 8170,
+  "Not recorded": 1583,
+  "confocal microscopy with consensus dermoscopy": 645,
+  "single image expert consensus": 380
+ },
+ "ham10000_dx": {
+  "nv": 5403,
+  "bkl": 727,
+  "mel": 614,
+  "vasc": 98,
+  "df": 73
+ },
+ "ham10000_sources": {
+  "vidir_molemax": 3944,
+  "vidir_modern": 1567,
+  "rosendahl": 1130,
+  "vienna_dias": 274
+ },
+ "ham10000_dx_type": {
+  "follow_up": 3704,
+  "histo": 2530,
+  "consensus": 647,
+  "confocal": 34
+ },
+ "ph2_artefact_positives": {
+  "dark_corner": 184,
+  "hair": 75,
+  "gel_border": 14,
+  "gel_bubble": 68,
+  "ruler": 0,
+  "ink": 3,
+  "patches": 0
+ },
+ "manual_annotation_overlap": 2593,
+ "manual_annotation_overlap_by_source": {
+  "Other": 2593
+ },
+ "manual_annotation_overlap_diagnosis": 2592,
+ "near_duplicate_pairs_same_diagnosis": 23,
+ "near_duplicate_pairs_identical": 11,
+ "near_duplicate_identical_pairs_discordant_diagnosis": 2,
+ "near_duplicate_label_decisions": 259,
+ "near_duplicate_label_decisions_agree": 252,
+ "near_duplicate_identical_label_decisions": 77,
+ "near_duplicate_identical_label_decisions_agree": 77,
+ "near_duplicate_by_source": {
+  "BCN": 26,
+  "Other": 11
+ },
+ "ph2_diagnosis": {
+  "atypical naevus": 80,
+  "common naevus": 80,
+  "melanoma": 40
+ },
+ "ph2_melanoma": 40,
+ "ph2_artefact_free": 2,
+ "ph2_distinct_artefact_profiles": 17
+}

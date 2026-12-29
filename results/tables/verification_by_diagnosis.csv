@@ -1,0 +1,15 @@
+cohort,diagnosis,verification,n,pct
+development,melanoma,histopathology,2849,100.0
+development,benign,histopathology,5321,67.10808424769833
+development,benign,not recorded,1583,19.964686593517467
+development,benign,confocal microscopy with consensus dermoscopy,645,8.134695421869088
+development,benign,single image expert consensus,380,4.7925337369151215
+HAM10000,melanoma,histo,614,100.0
+HAM10000,benign,follow_up,3704,58.784319949214414
+HAM10000,benign,histo,1916,30.40787176638629
+HAM10000,benign,consensus,647,10.268211395016664
+HAM10000,benign,confocal,34,0.5395968893826377
+PH2,melanoma,histopathology,33,82.5
+PH2,melanoma,clinical diagnosis only,7,17.5
+PH2,naevus,histopathology,8,5.0
+PH2,naevus,clinical diagnosis only,152,95.0

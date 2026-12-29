@@ -1,0 +1,17 @@
+part,item,question,answer
+A,Photos 1 and 2 (ISIC_0067502=ISIC_0067980; ISIC_0069013=ISIC_0071017),Same lesion,yes
+A,Photos 1 and 2,Dermoscopic impression,uncertain
+A,Photos 1 and 2,Recommendation,exclude all four records
+A,Photos 1 and 2,Key features,Brown reticular/globular pattern with focal asymmetry; diagnosis unresolved
+B1,ISIC_0000159,Compatible with melanoma,yes
+B1,ISIC_0000159,Keep in the analysis,keep
+B1,ISIC_0000159,Comment,Asymmetric pigmentation with dark blotches and blue-grey/white areas
+B2,ISIC_0000165,Compatible with melanoma,yes
+B2,ISIC_0000165,Keep in the analysis,keep
+B2,ISIC_0000165,Comment,"Asymmetric outline, eccentric dark blotches and uneven peripheral projections"
+B3,ISIC_0010094,Compatible with melanoma,yes
+B3,ISIC_0010094,Keep in the analysis,keep
+B3,ISIC_0010094,Comment,Irregular coarse network and grey-blue pigmentation; in situ status requires histology
+B4,ISIC_0058496; ISIC_0063362; ISIC_0064060,Compatible with melanoma,yes
+B4,ISIC_0058496; ISIC_0063362; ISIC_0064060,Keep in the analysis,keep
+B4,ISIC_0058496; ISIC_0063362; ISIC_0064060,Comment,"Matching contour, pigmentation and hairs in all views; same lesion"

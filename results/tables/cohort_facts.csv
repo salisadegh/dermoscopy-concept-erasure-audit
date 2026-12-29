@@ -1,0 +1,23 @@
+item,level_2,level_3,n,n_melanoma
+development benign diagnosis,Benign epidermal proliferations,Epidermal nevus,1,
+development benign diagnosis,Benign epidermal proliferations,Seborrheic keratosis,1316,
+development benign diagnosis,Benign epidermal proliferations,Solar lentigo,209,
+development benign diagnosis,Benign melanocytic proliferations,Nevus,6166,
+development benign diagnosis,Benign soft tissue proliferations - Fibro-histiocytic,Dermatofibroma,124,
+development benign diagnosis,Benign soft tissue proliferations - Vascular,not recorded,111,
+development benign diagnosis,Collision - Only benign proliferations,not recorded,2,
+HAM10000 recorded age 15 or less,,,135,1.0
+HAM10000 site,Trunk,,3660,275.0
+HAM10000 site,Lower extremity,,1733,119.0
+HAM10000 site,Upper extremity,,757,112.0
+HAM10000 site,Head and neck,,517,102.0
+HAM10000 site,Not recorded,,200,6.0
+HAM10000 site,Other,,48,0.0
+development site,Trunk,,4688,1091.0
+development site,Lower extremity,,1929,493.0
+development site,Head and neck,,1730,582.0
+development site,Not recorded,,1232,241.0
+development site,Upper extremity,,1195,441.0
+development site,Other,,4,1.0
+development indeterminate,Solar or actinic keratosis,,737,
+development indeterminate,Atypical melanocytic neoplasm,,1,

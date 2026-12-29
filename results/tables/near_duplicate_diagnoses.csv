@@ -1,0 +1,38 @@
+image_a,image_b,identical_pixels,class_a,class_b,diagnosis_a,diagnosis_b,same_class,same_diagnosis
+ISIC_0000164,ISIC_0014795,False,Malignant,Malignant,"Melanoma, NOS","Melanoma, NOS",True,True
+ISIC_0000193,ISIC_0015436,False,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0000204,ISIC_0014748,False,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0012127,ISIC_0012970,True,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0012160,ISIC_0013079,False,Benign,Malignant,Nevus,Melanoma Invasive,False,False
+ISIC_0012222,ISIC_0016003,False,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0012290,ISIC_0013594,False,Malignant,Malignant,Melanoma Invasive,Melanoma Invasive,True,True
+ISIC_0012672,ISIC_0012673,False,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0012887,ISIC_0012989,False,Malignant,Malignant,Melanoma in situ,Melanoma in situ,True,True
+ISIC_0013109,ISIC_0013163,False,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0015986,ISIC_0015987,False,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0053484,ISIC_0056643,False,Benign,Indeterminate,Solar lentigo,Solar or actinic keratosis,False,False
+ISIC_0053849,ISIC_0056053,False,Benign,Benign,Solar lentigo,Seborrheic keratosis,True,False
+ISIC_0054023,ISIC_0064545,True,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0054537,ISIC_0058895,False,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0055100,ISIC_0056302,False,Benign,Indeterminate,Solar lentigo,Solar or actinic keratosis,False,False
+ISIC_0055393,ISIC_0056302,False,Malignant,Indeterminate,"Melanoma, NOS",Solar or actinic keratosis,False,False
+ISIC_0055393,ISIC_0068014,False,Malignant,Indeterminate,"Melanoma, NOS",Solar or actinic keratosis,False,False
+ISIC_0056643,ISIC_0065909,False,Indeterminate,Benign,Solar or actinic keratosis,Solar lentigo,False,False
+ISIC_0057272,ISIC_0072042,True,Benign,Benign,Seborrheic keratosis,Seborrheic keratosis,True,True
+ISIC_0058813,ISIC_0067483,False,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0059418,ISIC_0060064,False,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0060997,ISIC_0072076,True,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0062238,ISIC_0063076,False,Indeterminate,Benign,Solar or actinic keratosis,Solar lentigo,False,False
+ISIC_0062238,ISIC_0072287,False,Indeterminate,Malignant,Solar or actinic keratosis,"Melanoma, NOS",False,False
+ISIC_0062259,ISIC_0063226,True,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0063304,ISIC_0064285,True,Benign,Benign,Seborrheic keratosis,Seborrheic keratosis,True,True
+ISIC_0063659,ISIC_0071073,True,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0064007,ISIC_0071850,True,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0065588,ISIC_0065639,True,Benign,Benign,Seborrheic keratosis,Seborrheic keratosis,True,True
+ISIC_0065843,ISIC_0067269,False,Malignant,Benign,"Melanoma, NOS",Nevus,False,False
+ISIC_0067375,ISIC_0068613,False,Malignant,Benign,"Melanoma, NOS",Dermatofibroma,False,False
+ISIC_0067375,ISIC_0069469,False,Malignant,Benign,"Melanoma, NOS",Dermatofibroma,False,False
+ISIC_0067483,ISIC_0072941,False,Benign,Benign,Nevus,Nevus,True,True
+ISIC_0067502,ISIC_0067980,True,Malignant,Benign,"Melanoma, NOS",Nevus,False,False
+ISIC_0069013,ISIC_0071017,True,Benign,Malignant,Nevus,"Melanoma, NOS",False,False
+ISIC_0069027,ISIC_0072287,False,Indeterminate,Malignant,Solar or actinic keratosis,"Melanoma, NOS",False,False

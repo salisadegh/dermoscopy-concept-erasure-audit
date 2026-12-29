@@ -1,0 +1,9 @@
+model,marginal_min,marginal_max,conditional_min,conditional_max,per_class_min,per_class_max
+ResNet50,7,7,7,7,13,14
+EfficientNet-B3,7,7,7,7,13,14
+ConvNeXt-Tiny,7,7,7,7,13,14
+ViT-B/16,7,7,7,7,13,14
+CLIP ViT-B/32,7,7,7,7,13,14
+DINOv2 ViT-B/14,7,7,7,7,13,14
+MONET,7,7,7,7,13,14
+PanDerm,7,7,7,7,13,14

@@ -49,7 +49,7 @@ principal components, standardised logistic regression).  Scenarios:
                      own random direction, erased jointly.
 
 Reliance is the AUROC lost when the artefact is set to the same value in every test image (the
-probe and the lesion content unchanged).  The refitted (oracle) cost is the AUROC gained by a
+probe and the lesion content unchanged).  The refitted reference cost ("oracle" in the tables) is the AUROC gained by a
 probe trained on the embeddings with the artefact over one trained on the same embeddings without
 it.  For each scenario the cost of erasing the observed labels with marginal LEACE (C), with LEACE
 fitted within classes (E), with task-conditional LEACE (F) and with SPLINCE (S) is the AUROC lost

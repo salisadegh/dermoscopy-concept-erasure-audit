@@ -126,6 +126,9 @@ def fig1():
     src = read("external_artefact_by_source").set_index("source")
     lab = read("external_auroc")
     lab = lab[(lab.variant == "thumbnail") & (lab.subset == "labelled")].iloc[0]
+    hl = pd.read_csv(C.ROOT / "results" / "lists" / "ham10000_lesions.csv")
+    hl = hl[(hl.series == "vidir_molemax") & (hl.artefact_labels == 1)]
+    mm_lab, mm_lab_mel = len(hl), int(hl.melanoma.sum())
     fig = plt.figure(figsize=(FULL, 150 * MM))
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, 180)
@@ -156,9 +159,10 @@ def fig1():
     ax.text(97, 140.5, "Second cohort: HAM10000", fontsize=8, fontweight="bold", ha="center")
     box(ax, 70, rows_y[0], 54, 9, f"{n('ham10000_images')} images of {n('ham10000_lesions')} lesions")
     box(ax, 70, rows_y[1], 54, 9, f"One image per lesion: {n('ham10000_one_per_lesion')}")
-    box(ax, 70, rows_y[3], 54, 14, f"Evaluated: {n('ham10000_evaluated')} lesions\n{n('ham10000_melanoma')} melanoma, {n('ham10000_benign')} benign\n"
+    box(ax, 70, rows_y[3] - 3.5, 54, 17.5, f"Evaluated: {n('ham10000_evaluated')} lesions\n{n('ham10000_melanoma')} melanoma, {n('ham10000_benign')} benign\n"
                                    f"Artefact labels: {int(lab.n):,} ({int(lab.n_melanoma)} melanomas)\n"
-                                   f"MoleMax series: {int(src.loc['vidir_molemax', 'n_evaluated']):,} ({int(src.loc['vidir_molemax', 'n_melanoma_evaluated'])} melanomas)",
+                                   f"MoleMax: {int(src.loc['vidir_molemax', 'n_evaluated']):,} ({int(src.loc['vidir_molemax', 'n_melanoma_evaluated'])} melanomas)\n"
+                                   f"MoleMax labelled: {mm_lab:,} ({mm_lab_mel} melanomas)",
         fc=soft, ec=BLUE)
     arrow(ax, 97, rows_y[0], 97, rows_y[1] + 9.3)
     arrow(ax, 97, rows_y[1], 97, rows_y[3] + 14.3)
@@ -191,9 +195,10 @@ def fig1():
     box(ax, 3, 3, 173, 22,
         "A logistic-regression probe for melanoma is refitted to each representation under lesion-grouped five-fold cross-validation, every step\n"
         "fitted on the training folds. Benchmark: synthetic artefacts with a set association are added to the development labels only (reliance\n"
-        "zero) or also to the embeddings (reliance known), with exact or erroneous labels and with occurrence independent of, or following, the\n"
-        "lesion. Two readouts are compared with the known reliance: the AUROC lost after erasure, and the difference in sensitivity between\n"
-        "melanoma images with and without the artefact at one threshold. Both readouts are then applied to the real labels and inside HAM10000.",
+        "zero) or also to the embeddings as a fixed vector (reliance known), with exact labels or label errors, and with occurrence independent of\n"
+        "the lesion, following it, or set by age, site and source. Two readouts are compared with the known reliance: the AUROC lost after erasure,\n"
+        "and the difference in sensitivity between melanoma images with and without the artefact at one threshold and at thresholds matched\n"
+        "within groups. Both readouts are then applied to the real labels and inside HAM10000; two dermatologists read hair blindly.",
         fs=7.3, fc="#fafafa")
     arrow(ax, 134, 29.2, 134, 25.3)
     save(fig, "Figure1")
@@ -271,7 +276,7 @@ def fig2():
     for col, color, marker, filled, ls, lab in (("cost_C", ORANGE, "s", True, "-", "Marginal erasure"),
                                                 ("cost_E", GREEN, "^", True, "-", "Class-conditional erasure"),
                                                 ("cost_F", GREEN, "^", False, (0, (1, 1.5)), "Task-conditional LEACE"),
-                                                ("oracle", INK2, "D", False, (0, (3, 2)), "Refitted (oracle) cost"),
+                                                ("oracle", INK2, "D", False, (0, (3, 2)), "Refitted reference cost"),
                                                 ("reliance", INK, "o", False, (0, (3, 2)), "Known reliance")):
         g = q.groupby("absd")[col]
         band_curve(ax, x, g.median().loc[x].values, g.min().loc[x].values, g.max().loc[x].values, color, marker, filled, ls, lab)
@@ -327,30 +332,84 @@ def fig2():
 
 # ----------------------------------------------------------------------------- Figure 3: benchmark, missed melanomas
 def fig3():
+    """Benchmark: missed melanomas against known reliance (both thresholds, lesion sweep, reader-informed errors)."""
     t = read("semisynthetic")
-    items = [("label_only", "Independent of lesion, no reliance"), ("subcollection_label_only", "Sub-collection label, no reliance"),
-             ("lesion10_label_only", "Follows lesion (0.10 SD), no reliance"), ("lesion_label_only", "Follows lesion (0.20 SD), no reliance"),
-             ("encoded_k1.5", "Encoded 1.5 SD (reliance)"), ("encoded_k3", "Encoded 3 SD (reliance)"),
-             ("lesion_encoded_k3", "Follows lesion and encoded 3 SD")]
-    fig = plt.figure(figsize=(FULL, 78 * MM))
-    for i, (pre, title) in enumerate((("sensgap90", "Sensitivity, melanoma images"), ("specgap90", "Specificity, benign images"))):
-        ax = fig.add_axes([0.31 + i * 0.36, 0.22, 0.30, 0.66])
-        ypos = rows_axis(ax, [it[1] for it in items] if i == 0 else [""] * len(items), "With minus without the artefact (points)")
+    rb = read("revision_benchmark")
+    rx = read("revision_benchmark_original_scenarios")
+    H = -0.186
+    DARK = "#4d4d4d"
+
+    def sub(tab, sc, d=H):
+        q = tab[tab.scenario == sc]
+        return q[np.isclose(q.delta, d)] if d is not None else q
+
+    # scenario, source of the one-threshold values, source and column of the matched values
+    items = [("Independent of lesion, no reliance", ("orig", "label_only"), ("rb", "label_only")),
+             ("Sub-collection label, no reliance", ("orig", "subcollection_label_only"), ("rx", "subcollection_label_only")),
+             ("Age, site and source, no reliance", ("rb", "attributes_x1_label_only"), ("rb", "attributes_x1_label_only")),
+             ("Follows lesion (0.10 SD), no reliance", ("orig", "lesion10_label_only"), ("rx", "lesion10_label_only")),
+             ("Follows lesion (0.20 SD), no reliance", ("orig", "lesion_label_only"), ("rx", "lesion_label_only")),
+             ("Encoded 1.5 SD (reliance)", ("orig", "encoded_k1.5"), None),
+             ("Encoded 3 SD (reliance)", ("orig", "encoded_k3"), ("rb", "encoded_k3")),
+             ("Follows lesion and encoded 3 SD", ("orig", "lesion_encoded_k3"), ("rx", "lesion_encoded_k3"))]
+    src = {"orig": t, "rb": rb, "rx": rx}
+    fig = plt.figure(figsize=(FULL, 150 * MM))
+    for i, (what, title) in enumerate((("sens", "Sensitivity, melanoma images"), ("spec", "Specificity, benign images"))):
+        ax = fig.add_axes([0.31 + i * 0.36, 0.60, 0.30, 0.34])
+        ypos = rows_axis(ax, [it[0] for it in items] if i == 0 else [""] * len(items), "With minus without the artefact (points)")
         if i:
             ax.set_yticklabels([])
-        for (sc, _), yy in zip(items, ypos):
-            sub = t[(t.scenario == sc) & np.isclose(t.delta, -0.186)]
-            for col, filled, dy in ((f"{pre}_B", True, 0.14), (f"{pre}_B_off", False, -0.14)):
-                m_, lo, hi = med_range(sub, col)
+        for (lab, (s_src, sc), msrc), yy in zip(items, ypos):
+            q = sub(src[s_src], sc)
+            if s_src == "orig":
+                cols = (f"{what}gap90_B", f"{what}gap90_B_off")
+            else:
+                cols = (f"{what}gap_pooled_B_true", f"{what}gap_pooled_Boff_true")
+            for col, filled, dy in ((cols[0], True, 0.22), (cols[1], False, 0.0)):
+                m_, lo, hi = med_range(q, col)
                 mark(ax, 100 * m_, 100 * lo, 100 * hi, yy + dy, BLUE, "o", filled)
-                if filled and i == 0:
-                    ax.text(100 * lo - 1.0, yy + dy, f"{100 * m_:.1f}".replace("-", "\u2212"), fontsize=6.5, color=INK2, ha="right", va="center")
-        if i == 0:
-            lo_all = min(100 * t[(t.scenario == sc) & np.isclose(t.delta, -0.186)][f"{pre}_B"].min() for sc, _ in items)
-            ax.set_xlim(lo_all - 5, max(ax.get_xlim()[1], 1.5))
-        fig_label(fig, 0.31 + i * 0.36 - (0.29 if i == 0 else 0.01), 0.90, "AB"[i], title)
-    fig.legend(handles=[handle(BLUE, "o", "Reference probe"), handle(BLUE, "o", "Same probe, artefact's effect removed", filled=False)],
-               loc="lower center", ncol=2, bbox_to_anchor=(0.6, 0.0), columnspacing=1.8, handletextpad=0.4)
+            if what == "sens" and msrc is not None:
+                qm = sub(src[msrc[0]], msrc[1])
+                m_, lo, hi = med_range(qm, "sensgap_matched_B_true")
+                mark(ax, 100 * m_, 100 * lo, 100 * hi, yy - 0.22, DARK, "D", True, ms=3.8)
+        ax.margins(x=0.05)
+        fig_label(fig, 0.31 + i * 0.36 - (0.29 if i == 0 else 0.01), 0.955, "AB"[i], title)
+    fig.legend(handles=[handle(BLUE, "o", "One threshold"), handle(BLUE, "o", "One threshold, artefact's effect removed", filled=False),
+                       handle(DARK, "D", "Thresholds matched within groups")],
+               loc="center", ncol=3, bbox_to_anchor=(0.52, 0.505), columnspacing=1.4, handletextpad=0.4)
+    # (C) sweep of lesion dependence
+    ax = fig.add_axes([0.075, 0.09, 0.33, 0.30])
+    levels = [0.0, 0.05, 0.10, 0.15, 0.20, 0.30]
+    for col, color, marker, lab in (("sensgap_pooled_B_true", BLUE, "o", "One threshold"), ("sensgap_matched_B_true", DARK, "D", "Thresholds matched within groups")):
+        med, lo, hi = [], [], []
+        for lv in levels:
+            q = rb[rb.scenario == f"lesionsweep_{lv:.2f}"]
+            a, b_, c_ = med_range(q, col)
+            med.append(100 * a); lo.append(100 * b_); hi.append(100 * c_)
+        band_curve(ax, levels, med, lo, hi, color, marker, label=lab)
+    ax.axhline(0, color=INK2, lw=0.8, zorder=1)
+    ax.set_xticks(levels, ["0", "0.05", "0.10", "0.15", "0.20", "0.30"])
+    ax.set_xlabel("Lesion dependence: within-class shift of the reference score (SD)")
+    ax.set_ylabel("Sensitivity difference (points)")
+    ax.legend(loc="lower left", handletextpad=0.4)
+    ax.margins(x=0.04)
+    fig_label(fig, 0.005, 0.425, "C", "Occurrence follows the lesion, no reliance")
+    # (D) reader-informed label errors
+    ax = fig.add_axes([0.715, 0.14, 0.265, 0.25])
+    ritems = [("No reliance, random errors", "reader_drop_fp00_random_label_only"),
+              ("No reliance, errors follow image", "reader_drop_fp00_score_label_only"),
+              ("Encoded, random errors", "reader_drop_fp00_random_k3"),
+              ("Encoded, errors follow image", "reader_drop_fp00_score_k3")]
+    ypos = rows_axis(ax, [r_[0] for r_ in ritems], "With minus without the artefact (points)")
+    for (lab, sc), yy in zip(ritems, ypos):
+        q = rb[rb.scenario == sc]
+        for col, marker, dy in (("sensgap_pooled_B_true", "o", 0.14), ("sensgap_pooled_B_obs", "s", -0.14)):
+            m_, lo, hi = med_range(q, col)
+            mark(ax, 100 * m_, 100 * lo, 100 * hi, yy + dy, BLUE, marker, True)
+    fig.legend(handles=[handle(BLUE, "o", "Grouped by true label"), handle(BLUE, "s", "Grouped by observed label")],
+               loc="lower center", bbox_to_anchor=(0.725, 0.0), ncol=2, handletextpad=0.4, columnspacing=1.2)
+    ax.margins(x=0.06)
+    fig_label(fig, 0.47, 0.425, "D", "Label errors at the rates of the blinded reading")
     save(fig, "Figure3")
 
 

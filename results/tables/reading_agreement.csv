@@ -1,0 +1,14 @@
+quantity,estimate,lo,hi,n
+n_both_yes_no,90.0,,,
+agreement,0.7444444444444445,0.6666666666666666,0.8222222222222222,
+kappa,0.32308698495748867,0.12901820112872,0.5167897716716041,
+first_yes_second_no,19.0,,,
+first_no_second_yes,4.0,,,
+first_yes_second_no_benign_label0,8.0,,,21.0
+first_yes_second_no_benign_label1,1.0,,,23.0
+first_yes_second_no_melanoma_label0,8.0,,,22.0
+first_yes_second_no_melanoma_label1,2.0,,,24.0
+agreement_label1,0.9361702127659575,,,47.0
+second_yes_among_first_yes_label1,44.0,,,47.0
+agreement_label0,0.5348837209302325,,,43.0
+second_yes_among_first_yes_label0,13.0,,,29.0

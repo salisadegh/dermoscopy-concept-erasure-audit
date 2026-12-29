@@ -64,5 +64,16 @@ python 25_external_calibration.py
 python 26_lists.py
 python 27_blinded_reading.py       # the sample itself: python 27_blinded_reading.py --sample
 
+# ---- analyses added in revision
+python 30_reading_revision.py      # the readings first: the 256-pixel reader scenarios of 28 use its estimates
+python 00_extract_embeddings.py convnext isic --no-crop 2>/dev/null || true   # whole thumbnail (if not already extracted)
+for enc in $ENCODERS; do
+  python 28_revision_benchmark.py "$enc"
+  python 29_revision_real.py "$enc"
+  python 29_revision_real.py "$enc" --refit 50
+done
+python 28_revision_benchmark.py --merge
+python 29_revision_real.py --merge
+
 # ---- stage 3: figures
 python 10_figures.py

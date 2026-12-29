@@ -12,3 +12,4 @@ concept-erasure==0.2.4
 matplotlib==3.11.2
 pillow==12.3.0
 requests==2.34.2
+open_clip_torch==2.32.0

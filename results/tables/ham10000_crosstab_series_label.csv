@@ -1,0 +1,5 @@
+series,melanoma,lesions_with_labels,lesions_without_labels
+MoleMax,0,3928,0
+MoleMax,1,8,8
+other series,0,2373,0
+other series,1,485,113
